@@ -1,3 +1,5 @@
+**[中文导航 · AI 工具与本地部署](guide/README.md)**　｜　[模型选择](guide/models.md)　｜　[安装与排错](guide/windows.md)　｜　[原版分类索引](#contents)
+
 <div align="center">
 	<img width="500" height="350" src="media/logo.svg" alt="Awesome">
 	<br>
