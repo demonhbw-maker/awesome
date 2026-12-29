@@ -1,0 +1,16 @@
+name: AI 工具更新周报
+on:
+  workflow_dispatch:
+  schedule:
+    - cron: '0 1 * * 1'
+permissions:
+  contents: read
+jobs:
+  report:
+    runs-on: ubuntu-latest
+    timeout-minutes: 6
+    steps:
+      - uses: actions/checkout@v6
+        with:
+          persist-credentials: false
+      - run: node guide/releases.mjs
